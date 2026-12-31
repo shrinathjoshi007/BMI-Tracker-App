@@ -6,12 +6,12 @@ plugins {
 
 android {
     namespace = "com.example.hp.bmi"
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.example.hp.bmi"
+        applicationId = "com.shrinath.hp.bmi"
         minSdk = 23
-        targetSdk = 35
+        targetSdk = 36
         versionCode = 2
         versionName = "2.0.0"
 
